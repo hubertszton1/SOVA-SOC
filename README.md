@@ -335,6 +335,16 @@ WEBHOOK_URL       = os.environ.get("DISCORD_WEBHOOK_URL")
 
 A `.env.example` documents the required variables without exposing real values.
 
+### snmp_exporter config
+
+`snmp.yml` is intentionally **not committed** to keep the repository clean: it is the
+large upstream snmp_exporter default config with only the SNMP community string changed
+to the lab value. Recreate it with:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/prometheus/snmp_exporter/main/snmp.yml -o snmp_exporter/snmp.yml
+sed -i 's/community: public/community: <your-community>/' snmp_exporter/snmp.yml
+```
 ---
 
 *SOVA is a home lab built for learning IT/OT security monitoring. It is not a production
