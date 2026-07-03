@@ -1,0 +1,1 @@
+alert tcp any any -> 192.168.40.10 502 (msg:"OT UNAUTHORIZED Modbus Write FC6"; flow:to_server,established; content:"|06|"; offset:7; depth:1; sid:9000001; rev:1;)

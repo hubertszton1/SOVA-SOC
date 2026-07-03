@@ -90,11 +90,10 @@ A single OPNsense host feeds three parallel pipelines:
 
 ## Environment
 
-![Proxmox host](images/proxmox-host.png)
 
 | Component | Detail |
 |-----------|--------|
-| Hypervisor | Proxmox VE 9.x |
+| Hypervisor | Proxmox VE 9.2.3 |
 | Host CPU | Intel Core i5-7500 (4 cores) |
 | Host RAM | 16 GB |
 | Firewall | OPNsense 26.1 (2 vCPU / 4 GB / 20 GB) |
@@ -258,8 +257,7 @@ alone reveals whether the firewall or the absence of a service is responsible.
 ```
 sova-soc/
 ├── README.md
-├── docs/
-│   └── (moved to /images)        # topology, data-flow, dashboards, proof screenshots
+├── images/                       # topology, data-flow, dashboards, proof screenshots
 ├── opnsense/
 │   ├── local.rules               # custom Suricata Modbus signature
 │   └── restore_modbus_rule.sh    # re-applies rule after GUI rule update

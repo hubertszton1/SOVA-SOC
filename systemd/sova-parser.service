@@ -1,0 +1,14 @@
+[Unit]
+Description=SOVA SOC Parser Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -u /root/sova-automation/parser.py
+Restart=always
+RestartSec=5
+User=root
+WorkingDirectory=/root/sova-automation
+
+[Install]
+WantedBy=multi-user.target
